@@ -77,14 +77,14 @@ fn ends_with(s : String, suffix : String) -> Bool {
 
 ///|
 /// Create a new empty INI configuration
-pub fn IniConfig::new() -> IniConfig {
+pub fn IniConfig::IniConfig() -> IniConfig {
   { sections: Map([]), }
 }
 
 ///|
 /// Parse an INI string and return the configuration
 pub fn parse(content : String) -> Result[IniConfig, ParseError] {
-  let config = IniConfig::new()
+  let config = IniConfig()
   let mut current_section = ""
   let lines = content.split("\n")
   for line_view in lines {
