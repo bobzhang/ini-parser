@@ -297,7 +297,7 @@ test "config access methods" {
 
 ///|
 test "config modification methods" {
-  let config = @lib.IniConfig::new()
+  let config = @lib.IniConfig()
 
   // Test set method
   config.set("section1", "key1", "value1")
@@ -313,7 +313,7 @@ test "config modification methods" {
 
 ///|
 test "to_string conversion" {
-  let config = @lib.IniConfig::new()
+  let config = @lib.IniConfig()
   config.set("database", "host", "localhost")
   config.set("database", "port", "5432")
   config.set("server", "port", "8080")
