@@ -75,7 +75,7 @@ boolean=true
 ### Functions
 
 - `parse(content: String) -> Result[IniConfig, ParseError]` - Parse INI string
-- `IniConfig::new() -> IniConfig` - Create empty configuration
+- `IniConfig() -> IniConfig` - Create empty configuration
 - `get(section: String, key: String) -> Option[String]` - Get value
 - `get_or_default(section: String, key: String, default: String) -> String` - Get with fallback
 - `has_section(section: String) -> Bool` - Check section existence
