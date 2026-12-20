@@ -13,7 +13,7 @@ fn IniConfig::get_or_default(Self, String, String, String) -> String
 fn IniConfig::has_key(Self, String, String) -> Bool
 fn IniConfig::has_section(Self, String) -> Bool
 fn IniConfig::keys(Self, String) -> Array[String]
-fn IniConfig::new() -> Self
+fn IniConfig::IniConfig() -> Self
 fn IniConfig::sections(Self) -> Array[String]
 fn IniConfig::set(Self, String, String, String) -> Unit
 fn IniConfig::to_string(Self) -> String
